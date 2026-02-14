@@ -1,0 +1,43 @@
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Document</title>
+      <link rel="stylesheet" href="./styles.css" />
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    </head>
+
+    <body>
+     <div class="language">
+    <input type="checkbox" id="control">
+    <label for="control">
+      <span>
+        <i class="fa-solid fa-language"></i>
+      </span>
+    </label>
+</div>
+<div class="main">
+    <div class="loginDiv">
+        <form class="inputField" name="register" onsubmit="return myfuntion">
+            <label for="name">
+                <span data-i18n="username">User Name/Mail</span>
+                <input name="fname" type="text" placeholder="Add your mail or name" data-i18n-placeholder="username_ph" id="name" required/>
+            </label>
+            <label for="password">
+                <span data-i18n="password">Password</span>
+                <input name="fpassword" type="text" placeholder="Your password" data-i18n-placeholder="password_ph" id="password" required/>
+            </label>
+            <div class="btn">
+                <button data-i18n="login">
+                    LogIn
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+
+      <script src="./script.js"></script>
+    </body>
+</html>

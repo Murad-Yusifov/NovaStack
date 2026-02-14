@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+    background-color: orangered;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-width: 22rem;
+
+}
+
+.language {
+    color:rgb(255, 255, 255);
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    font-size: clamp(1.2rem, 4vw, 2rem);
+    cursor: pointer;
+    z-index: 999;
+
+
+}
+.language label {
+    display: flex;
+    flex-direction: column;
+}
+.loginDiv {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px 0;
+    background: rgba(255, 255, 255, 0.2); 
+     backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  border-radius: 15px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+
+
+}
+
+.inputField  {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 15px;
+
+
+    width: 90%;
+    background: rgba(255, 255, 255, 0.3); 
+
+
+
+}
+
+.inputField label  {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    text-transform: lowercase;
+    width: 90%;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.3); 
+    border-radius: 15px;
+    
+
+
+}
+
+.inputField label input {
+    width: 95%;
+    height: 30px;
+    padding-left: 10px;
+    outline: 1px solid orange;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+}
+.btn {
+width: 100%;
+margin-top: 1rem;
+display: flex;
+align-items: center;
+justify-content: center;
+
+}
+
+.btn button {
+    width: 95%;
+    height: 30px;
+    cursor: pointer;
+    color: red;
+    font-weight: bold;
+    font-size: 1rem;
+    background-color: orange;
+    border: 0;
+    border-radius: 10px;
+
+     &:hover {
+        background-color: rgba(223, 155, 28, 04);
+        transition: 0.2s ease-in-out;
+     }
+
+     &:active {
+        background-color: #ccc;
+     }
+
+}
+
+
+#control {
+    display: none;
+
+}
+.lanDiv {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    left: auto;
+    color: black;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 5px;
+    width: max-content;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2 ease;
+
+}
+
+#control:checked  ~ .lanDiv {
+opacity: 1;
+pointer-events: auto;
+
+}
+
+@media (min-width:768px) {
+    .main {
+        max-width: 26rem;
+    }
+    
+}

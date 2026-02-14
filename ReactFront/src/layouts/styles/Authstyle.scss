@@ -1,0 +1,30 @@
+.languuage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  position: fixed;
+  top: 0;
+  right: 1rem;
+
+  label {
+    width: 100%;
+  }
+  .menu {
+    width: 100%;
+    max-width: 5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    .btn {
+      background: purple;
+      color: white;
+      outline: none;
+      font-size: 1.25rem;
+      padding: 0.25rem;
+    }
+  }
+
+}
